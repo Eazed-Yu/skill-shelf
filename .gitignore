@@ -1,0 +1,11 @@
+.env
+.env.*
+.local/
+tmp/
+node_modules/
+.agents/
+.pi/
+.codex/
+.claude/
+.mcp.json
+.DS_Store
