@@ -16,3 +16,11 @@
 ## 示例请求
 
 > 只读审查这次订单页的改动。重点看表头语义、筛选后返回列表时的状态和表单提交失败后的恢复路径。每条发现给出文件位置与用户影响，避免泛泛的审美建议。
+
+## 安装上游版
+
+```bash
+npx skills@1.12.1 add vercel-labs/agent-skills --skill web-design-guidelines --global --agent pi codex
+```
+
+这个仓库还提供其他技能。单独复制时，需要同时保留 references/command.md 中的审查规则。

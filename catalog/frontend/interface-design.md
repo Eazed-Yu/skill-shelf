@@ -18,3 +18,11 @@
 ## 示例请求
 
 > 为只读人员和审批人员规划两种订单工作台。先列出各自的高频任务，再给出默认列、筛选条件和主操作。沿用现有组件，说明哪些决策值得跨页面复用。
+
+## 安装上游版
+
+```bash
+npx skills@1.12.1 add Dammyjay93/interface-design --skill interface-design --global --agent pi codex
+```
+
+这里只选取界面设计 Skill。上游 Claude Code 插件附带的斜杠命令不包含在内。

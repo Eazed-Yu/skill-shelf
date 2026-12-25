@@ -18,3 +18,11 @@ Skill 提供组合规则，[官方 MCP](https://ui.shadcn.com/docs/mcp) 可以�
 ## 示例请求
 
 > 对照项目现有的成员邀请表单，统一角色编辑弹窗中的字段分组、校验提示和菜单结构。复用已安装组件，不改权限逻辑，也不要覆盖已有主题。
+
+## 安装上游版
+
+```bash
+npx skills@1.12.1 add shadcn-ui/ui --skill shadcn --global --agent pi codex
+```
+
+这里只安装指导文件。项目组件、CLI 和 [shadcn MCP](https://ui.shadcn.com/docs/mcp) 分别管理。

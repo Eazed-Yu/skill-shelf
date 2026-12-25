@@ -15,3 +15,11 @@
 ## 示例请求
 
 > 阅读现有 React 路由和布局，判断独立产品演示页是否满足文档滚动和单实例要求。列出接入点、样式隔离范围与卸载清理要求，先不改代码。
+
+## 安装上游版
+
+```bash
+npx skills@1.12.1 add cxyax/swarm-cursors-skills --skill swarm-page-builder --global --agent pi codex
+```
+
+安装后，模板留在技能目录中。将它接入 React 项目之前，先核对素材授权和现有布局。

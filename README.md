@@ -11,6 +11,16 @@
 | 复查表格、键盘操作、表单反馈 | [Web Design Guidelines](catalog/frontend/web-design-guidelines.md) | 有具体修复记录，规则可以按文件和行号核对 |
 | 制作多光标协作演示页 | [Swarm Page Builder](catalog/frontend/swarm-page-builder.md) | 专项收藏，目前仅核对了上游资料 |
 
+## 按需安装
+
+打开上表中的笔记，找到「安装上游版」，只复制需要的那一条命令。示例使用 [Skills CLI](https://github.com/vercel-labs/skills) 1.12.1，需要本机提供 npx。
+
+- **范围**　示例为 Pi 和 Codex 选择用户级共享目录 `~/.agents/skills/`。只想用于当前项目时，先进入项目根目录，删除命令中的 `--global`，安装位置变为 `.agents/skills/`。
+- **版本**　命令固定了安装器版本，Skill 跟随上游默认分支。若要复现笔记对应的版本，打开「核对版本」，从该提交复制包含 SKILL.md 的完整技能目录，保留引用文件。
+- **已有同名技能**　先比较文件差异，尤其是本地对浏览器操作、测试、Hook 和工具权限的限制。覆盖安装可能丢失这些调整。示例保留安装确认步骤。
+
+安装后可用 `npx skills@1.12.1 list --global` 查看用户级清单。已打开的 Pi 会话用 `/reload` 刷新，Codex 可在新会话中发现技能。
+
 ## 组合使用
 
 以订单后台为例，客服需要尽快找到一笔订单，财务需要核对一批退款。先用 **Interface Design** 确定两个角色各自最常用的筛选条件、默认列和操作入口。项目采用 **shadcn/ui** 时，再用 **shadcn** 复用现成的表单和菜单。最后用 **Web Design Guidelines** 看一遍改动，检查筛选状态能否恢复、错误提示能否指导用户继续操作。
