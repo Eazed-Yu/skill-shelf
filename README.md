@@ -1,6 +1,8 @@
 # Skill Shelf
 
-前端 Agent Skills 收藏夹。点击名称查看示例和安装命令。
+Agent Skills 与 Pi 插件收藏夹。点击名称查看示例和安装命令。
+
+## Skills
 
 | 想做什么 | 选哪个 Skill |
 | --- | --- |
@@ -8,7 +10,16 @@
 | 用 shadcn/ui 搭表单、菜单和弹窗 | [shadcn](catalog/frontend/shadcn.md) |
 | 检查键盘操作、表格语义和表单反馈 | [Web Design Guidelines](catalog/frontend/web-design-guidelines.md) |
 | 在网页中演示多光标搭建页面 | [Swarm Page Builder](catalog/frontend/swarm-page-builder.md) |
+| 按闭环排查复杂 Bug 和性能退化 | [Diagnosing Bugs](catalog/engineering/diagnosing-bugs.md) |
 
-示例用 [Skills CLI](https://github.com/vercel-labs/skills) 为 Pi 和 Codex 全局安装上游最新版。仅当前项目使用时，在项目根目录去掉 `--global` 运行。覆盖同名 Skill 前先检查本地改动。
+## Pi 插件
+
+| 想做什么 | 选哪个插件 |
+| --- | --- |
+| 委派子代理并行调研、评审或后台执行 | [pi-subagents](catalog/pi/pi-subagents.md) |
+| 折叠工具调用、分栏展示 Diff 与优化终端排版 | [pi-tidy](catalog/pi/pi-tidy.md) |
+| 联网搜索、抓网页/PDF、克隆仓库与解析视频 | [pi-web-access](catalog/pi/pi-web-access.md) |
+
+Skills 示例用 [Skills CLI](https://github.com/vercel-labs/skills) 为 Pi 和 Codex 全局安装上游最新版（仅当前项目使用时去掉 `--global`）；Pi 插件用 `pi install` 安装。覆盖同名项前先检查本地改动。
 
 [添加收藏](TEMPLATE.md)
