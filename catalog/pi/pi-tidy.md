@@ -10,6 +10,6 @@ pi install npm:pi-tidy
 
 需要 Node ≥ 22 和 Pi ≥ 1.1.0；Bash 语法高亮、输出行数预算和写入预览需 Pi ≥ 1.3.0。图标显示依赖 Nerd Font，且会按设计忽略 Pi 原生的 `hideThinkingBlock` 设置。
 
-仅核对上游资料。
+已核对本地安装包：`pi-tidy:src` 对应扩展入口 `./src/index.ts`。安装时使用上面的 npm 包名，不带冒号后缀。
 
 [上游仓库](https://github.com/Andy8647/pi-tidy) · [核对版本 v0.15.1](https://github.com/Andy8647/pi-tidy/tree/v0.15.1) · 2026-12-30
