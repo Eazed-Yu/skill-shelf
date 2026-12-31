@@ -1,6 +1,6 @@
 # Skill Shelf
 
-Agent Skills 与 Pi 插件收藏夹。点击名称查看示例和安装命令。
+Agent Skills、Pi 插件与 MCP 服务收藏夹。点击名称查看示例和接入方式。
 
 ## Skills
 
@@ -21,5 +21,11 @@ Agent Skills 与 Pi 插件收藏夹。点击名称查看示例和安装命令。
 | 联网搜索、抓网页/PDF、克隆仓库与解析视频 | [pi-web-access](catalog/pi/pi-web-access.md) |
 
 Skills 示例用 [Skills CLI](https://github.com/vercel-labs/skills) 为 Pi 和 Codex 全局安装上游最新版（仅当前项目使用时去掉 `--global`）；Pi 插件用 `pi install` 安装。覆盖同名项前先检查本地改动。
+
+## MCP 服务
+
+| 想做什么 | 选哪个服务 |
+| --- | --- |
+| 查询 DNS 记录、管理 Workers 等 Cloudflare 资源 | [Cloudflare API](catalog/mcp/cloudflare-api.md) |
 
 [添加收藏](TEMPLATE.md)
